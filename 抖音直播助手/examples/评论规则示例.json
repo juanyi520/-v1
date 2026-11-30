@@ -1,0 +1,18 @@
+{
+  "schema_version": 2,
+  "saved_at": "2026-01-01 00:00:00",
+  "models": ["示例机型 A", "示例机型 B"],
+  "devices": {
+    "SERIAL_A": "示例机型 A",
+    "SERIAL_B": "示例机型 B"
+  },
+  "rules": [
+    {"model": "示例机型 A", "second": 60, "text": "刚进来，老师讲到哪里了？"},
+    {"model": "示例机型 A", "second": 245, "text": "本科应届，专业不对口能投吗"},
+    {"model": "示例机型 A", "second": 540, "text": "网申需要提前准备什么材料"},
+    {"model": "示例机型 B", "second": 60, "text": "第一次来，先听一会儿"},
+    {"model": "示例机型 B", "second": 300, "text": "笔试一般考什么内容"},
+    {"model": "示例机型 B", "second": 900, "text": "现在准备还来得及吗"},
+    {"device": "SERIAL_A", "second": 180, "text": "这条只对 SERIAL_A 生效，优先级高于机型规则"}
+  ]
+}

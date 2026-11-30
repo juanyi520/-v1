@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "saved_at": "2026-01-01 00:00:00",
+  "values": {
+    "target_keyword": "示例直播间关键词",
+    "max_swipe_attempts": 40,
+    "like_enabled": true,
+    "like_taps_per_batch": 180,
+    "like_tap_interval": 0.12,
+    "like_jitter_px": 30,
+    "like_batch_rest": 1.0,
+    "like_check_every_n": 15,
+    "comment_enabled": true,
+    "comment_preset_file": "评论规则.json",
+    "comment_start_delay": 60,
+    "comment_time_scale": 1.0,
+    "comment_shuffle_binding": true,
+    "audit_interval": 60,
+    "audit_confirm_count": 3,
+    "audit_confirm_delay": 3.0,
+    "audit_score_min": 6,
+    "reenter_max_attempts": 3,
+    "max_runtime_minutes": 0,
+    "max_concurrent": 10
+  }
+}

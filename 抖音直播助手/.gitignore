@@ -1,0 +1,41 @@
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.eggs/
+build/
+dist/
+# ---------- 预打包程序（单文件约 37MB，建议随 Release 分发，不入库） ----------
+release/
+*.spec.bak
+
+# ---------- 虚拟环境 ----------
+.venv/
+venv/
+env/
+
+# ---------- 运行时生成的数据（含本机设备信息 / 业务内容，不上传） ----------
+启动配置.json
+评论规则.json
+评论预设.txt
+comment_script.json
+输入通道实测结果.json
+输入通道实测结果.txt
+adbkeyboard_install_result.txt
+adbkeyboard_orig_ime.txt
+_旧格式规则.json
+*.log
+
+# ---------- 临时文件 / 截图 ----------
+diag*.txt
+*.png
+!assets/**/*.png
+*.tmp
+
+# ---------- 编辑器 ----------
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

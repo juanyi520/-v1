@@ -1,0 +1,7 @@
+# 运行依赖（已在 Python 3.14 + Windows 10/11 上验证）
+# 建议 Python 3.10 及以上
+adbutils==2.12.0
+uiautomator2==3.7.0
+customtkinter==6.0.0
+pillow>=10.0
+requests>=2.31        # 仅「剧本引擎.py --llm」大模型模式需要
